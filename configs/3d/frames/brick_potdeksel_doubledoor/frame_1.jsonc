@@ -1,0 +1,119 @@
+{
+    "type": "frame_brick_potdeksel_doubledoor_1",
+
+    "textures": [
+        {
+            "name": "texture_wood",
+            "url": "./assets/textures/wood/wood_texture_base_baseColor.jpg"
+        },
+        {
+            "name": "texture_wood_light",
+            "url": "./assets/textures/wood/wood_texture_light_baseColor.jpg"
+        },
+        {
+            "name": "texture_wood_black",
+            "url": "./assets/textures/wood/wood_texture_black_baseColor.jpg"
+        },
+        {
+            "name": "texture_wood_normal",
+            "url": "./assets/textures/wood/wood_texture_normal.jpg"
+        },
+        {
+            "name": "texture_wood_roughness",
+            "url": "./assets/textures/wood/wood_texture_roughness.png"
+        }
+    ],
+    "models": [
+        {
+            "name": "log_50x70x1000",
+            "url": "./assets/models/wall/log_50x70x1000.obj"
+        }
+    ],
+    "materials": [
+        {
+            "name": "material_wood",
+            "type": "standart",
+
+            "map": "texture_wood",
+            "normalMap": "texture_wood_normal",
+            "metalness": 0
+        },
+        {
+            "name": "material_wood_light",
+            "type": "standart",
+
+            "map": "texture_wood_light",
+            "normalMap": "texture_wood_normal",
+            "roughness": 1,
+            "roughnessMap": "texture_wood_roughness",
+            "metalness": 0
+        }
+    ],
+    "objects": [
+        {
+            "name": "l1", 
+            "model": "log_50x70x1000",
+            "material": "material_wood",
+            "rotation": {
+                "x": 0, "y": 0, "z": 90
+            },
+            "position": {
+                "x": 0.025, "y": 0, "z": 0
+            }
+        },
+        {
+            "name": "r1", 
+            "model": "log_50x70x1000",
+            "material": "material_wood",
+            "rotation": {
+                "x": 0, "y": 0, "z": 90
+            },
+            "position": {
+                "x": 0.025, "y": 0, "z": 0
+            }
+        }
+    ],
+
+    "parts": [
+        {
+            "object": "l1",
+            "scaling": true,
+            "initial": {
+                "x": 0,
+                "y": 1000,
+                "z": 0
+            },
+            "oversize": {
+                "x": 0,
+                "y": 500,
+                "z": 0
+            },
+            "relative": {
+                "x": { "a": 0.25, "b": -635 }, //offset?
+                "y": { "a": 0, "b": 450 },
+                "z": { "a": 0.5, "b": -60}
+            }
+        },
+        {
+            "object": "r1",
+            "scaling": true,
+            "initial": {
+                "x": 0,
+                "y": 1000,
+                "z": 0
+            },
+            "oversize": {
+                "x": 0,
+                "y": 500,
+                "z": 0
+            },
+            "relative": {
+                "x": { "a": 0.75, "b": 635 }, //offset?
+                "y": { "a": 0, "b": 450 },
+                "z": { "a": 0.5, "b": -60}
+            }
+        }
+    ],
+    "customizations": [
+    ]
+}

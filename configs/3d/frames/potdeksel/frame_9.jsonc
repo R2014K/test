@@ -1,0 +1,330 @@
+{
+    "type": "frame_potdeksel_9",
+
+    "textures": [
+        {
+            "name": "texture_wood",
+            "url": "./assets/textures/wood/wood_texture_base_baseColor.jpg"
+        },
+        {
+            "name": "texture_wood_light",
+            "url": "./assets/textures/wood/wood_texture_light_baseColor.jpg"
+        },
+        {
+            "name": "texture_wood_black",
+            "url": "./assets/textures/wood/wood_texture_black_baseColor.jpg"
+        },
+        {
+            "name": "texture_wood_normal",
+            "url": "./assets/textures/wood/wood_texture_normal.jpg"
+        },
+        {
+            "name": "texture_wood_roughness",
+            "url": "./assets/textures/wood/wood_texture_roughness.png"
+        }
+    ],
+    "models": [
+        {
+            "name": "log_50x70x1000",
+            "url": "./assets/models/wall/log_50x70x1000.obj"
+        }
+    ],
+    "materials": [
+        {
+            "name": "material_wood",
+            "type": "standart",
+
+            "map": "texture_wood",
+            "normalMap": "texture_wood_normal",
+            "metalness": 0
+        },
+        {
+            "name": "material_wood_light",
+            "type": "standart",
+
+            "map": "texture_wood_light",
+            "normalMap": "texture_wood_normal",
+            "roughness": 1,
+            "roughnessMap": "texture_wood_roughness",
+            "metalness": 0
+        }
+    ],
+    "objects": [
+        {
+            "name": "v1", 
+            "model": "log_50x70x1000",
+            "material": "material_wood",
+            "rotation": {
+                "x": 0, "y": 0, "z": 90
+            },
+            "position": {
+                "x": 0.025, "y": 0, "z": 0
+            }
+        },
+        {
+            "name": "v2", 
+            "model": "log_50x70x1000",
+            "material": "material_wood",
+            "rotation": {
+                "x": 0, "y": 0, "z": 90
+            },
+            "position": {
+                "x": 0.025, "y": 0, "z": 0
+            }
+        },
+        {
+            "name": "v3", 
+            "model": "log_50x70x1000",
+            "material": "material_wood",
+            "rotation": {
+                "x": 0, "y": 0, "z": 90
+            },
+            "position": {
+                "x": 0.025, "y": 0, "z": 0
+            }
+        },
+        {
+            "name": "v4", 
+            "model": "log_50x70x1000",
+            "material": "material_wood",
+            "rotation": {
+                "x": 0, "y": 0, "z": 90
+            },
+            "position": {
+                "x": 0.025, "y": 0, "z": 0
+            }
+        },
+        {
+            "name": "v5", 
+            "model": "log_50x70x1000",
+            "material": "material_wood",
+            "rotation": {
+                "x": 0, "y": 0, "z": 90
+            },
+            "position": {
+                "x": 0.025, "y": 0, "z": 0
+            }
+        },
+        {
+            "name": "v6", 
+            "model": "log_50x70x1000",
+            "material": "material_wood",
+            "rotation": {
+                "x": 0, "y": 0, "z": 90
+            },
+            "position": {
+                "x": 0.025, "y": 0, "z": 0
+            }
+        },
+        {
+            "name": "v7", 
+            "model": "log_50x70x1000",
+            "material": "material_wood",
+            "rotation": {
+                "x": 0, "y": 0, "z": 90
+            },
+            "position": {
+                "x": 0.025, "y": 0, "z": 0
+            }
+        },
+        {
+            "name": "v8", 
+            "model": "log_50x70x1000",
+            "material": "material_wood",
+            "rotation": {
+                "x": 0, "y": 0, "z": 90
+            },
+            "position": {
+                "x": 0.025, "y": 0, "z": 0
+            }
+        },
+        {
+            "name": "v9", 
+            "model": "log_50x70x1000",
+            "material": "material_wood",
+            "rotation": {
+                "x": 0, "y": 0, "z": 90
+            },
+            "position": {
+                "x": 0.025, "y": 0, "z": 0
+            }
+        }
+    ],
+
+    "parts": [
+        {
+            "object": "v1",
+            "scaling": true,
+            "initial": {
+                "x": 0,
+                "y": 1000,
+                "z": 0
+            },
+            "oversize": {
+                "x": 0,
+                "y": 100,
+                "z": 0
+            },
+            "relative": { 
+                "x": { "a": 0.1, "b": 0 }, //offset?
+                "y": { "a": 0, "b": 50 },
+                "z": { "a": 0.5, "b": -60}
+            }
+        },
+        {
+            "object": "v2",
+            "scaling": true,
+            "initial": {
+                "x": 0,
+                "y": 1000,
+                "z": 0
+            },
+            "oversize": {
+                "x": 0,
+                "y": 100,
+                "z": 0
+            },
+            "relative": { 
+                "x": { "a": 0.2, "b": 0 }, //offset?
+                "y": { "a": 0, "b": 50 },
+                "z": { "a": 0.5, "b": -60}
+            }
+        },
+        {
+            "object": "v3",
+            "scaling": true,
+            "initial": {
+                "x": 0,
+                "y": 1000,
+                "z": 0
+            },
+            "oversize": {
+                "x": 0,
+                "y": 100,
+                "z": 0
+            },
+            "relative": { 
+                "x": { "a": 0.3, "b": 0 }, //offset?
+                "y": { "a": 0, "b": 50 },
+                "z": { "a": 0.5, "b": -60}
+            }
+        },
+        {
+            "object": "v4",
+            "scaling": true,
+            "initial": {
+                "x": 0,
+                "y": 1000,
+                "z": 0
+            },
+            "oversize": {
+                "x": 0,
+                "y": 100,
+                "z": 0
+            },
+            "relative": { 
+                "x": { "a": 0.4, "b": 0 }, //offset?
+                "y": { "a": 0, "b": 50 },
+                "z": { "a": 0.5, "b": -60}
+            }
+        },
+        {
+            "object": "v5",
+            "scaling": true,
+            "initial": {
+                "x": 0,
+                "y": 1000,
+                "z": 0
+            },
+            "oversize": {
+                "x": 0,
+                "y": 100,
+                "z": 0
+            },
+            "relative": { 
+                "x": { "a": 0.5, "b": 0 }, //offset?
+                "y": { "a": 0, "b": 50 },
+                "z": { "a": 0.5, "b": -60}
+            }
+        },
+        {
+            "object": "v6",
+            "scaling": true,
+            "initial": {
+                "x": 0,
+                "y": 1000,
+                "z": 0
+            },
+            "oversize": {
+                "x": 0,
+                "y": 100,
+                "z": 0
+            },
+            "relative": { 
+                "x": { "a": 0.6, "b": 0 }, //offset?
+                "y": { "a": 0, "b": 50 },
+                "z": { "a": 0.5, "b": -60}
+            }
+        },
+        {
+            "object": "v7",
+            "scaling": true,
+            "initial": {
+                "x": 0,
+                "y": 1000,
+                "z": 0
+            },
+            "oversize": {
+                "x": 0,
+                "y": 100,
+                "z": 0
+            },
+            "relative": {
+                "x": { "a": 0.7, "b": 0 }, //offset?
+                "y": { "a": 0, "b": 50 },
+                "z": { "a": 0.5, "b": -60}
+            }
+        },
+        {
+            "object": "v8",
+            "scaling": true,
+            "initial": {
+                "x": 0,
+                "y": 1000,
+                "z": 0
+            },
+            "oversize": {
+                "x": 0,
+                "y": 100,
+                "z": 0
+            },
+            "relative": {
+                "x": { "a": 0.8, "b": 0 }, //offset?
+                "y": { "a": 0, "b": 50 },
+                "z": { "a": 0.5, "b": -60}
+            }
+        },
+        {
+            "object": "v9",
+            "scaling": true,
+            "initial": {
+                "x": 0,
+                "y": 1000,
+                "z": 0
+            },
+            "oversize": {
+                "x": 0,
+                "y": 100,
+                "z": 0
+            },
+            "relative": {
+                "x": { "a": 0.9, "b": 0 }, //offset?
+                "y": { "a": 0, "b": 50 },
+                "z": { "a": 0.5, "b": -60}
+            }
+        }
+    ],
+    "customizations": [
+    ]
+}
+

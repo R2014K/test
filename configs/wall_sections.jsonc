@@ -1,0 +1,2562 @@
+[    // Wall sections configuration file
+    /**
+    {
+        "type": "section type", // type name, used for everything
+        "name": "setion name", // section name to use in UI
+        "size": { // size limits pf section
+            "min": number, // minimal length of section
+            "max": number // maximal length of section
+        },
+        "group": string, // Group name that uses for separator generation or empty string if no group
+        "frame": [ // additional parts pf section based on length
+            {
+                "type": "frame type", // type name of frame (maybe material)
+                "size": {
+                    "min": number, // minimal length of frame to apply into section
+                    "max": number, // maximal length of frame to apply into section
+                }
+            }
+        ]
+    }
+    */
+    {// Empty wall
+        "type": "empty",
+        "group": "",
+        "name": "Empty",
+        "size": {
+            "min": 0, "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "corners",
+                "size": {
+                    "min": 1000,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark"
+        ]
+    },
+    {// Empty wall
+        "type": "empty_2",
+        "group": "",
+        "name": "Empty",
+        "size": {
+            "min": 0, "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "corners_2",
+                "size": {
+                    "min": 1000,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark"
+        ]
+    },
+    {// Beam to use betweem sections
+        "type": "beam",
+        "group": "",
+        "name": "Beam",
+        "size": {
+            "min": 200, "max": 200
+        },
+        "frame": [],
+        "customization": [
+            "dark"
+        ]
+    },
+    {// Beam to use betweem sections
+        "type": "concrete_beam",
+        "group": "",
+        "name": "Concrete beam",
+        "size": {
+            "min": 200, "max": 200
+        },
+        "frame": [],
+        "customization": [
+            "dark"
+        ]
+    },
+    {
+        "type": "zhaluzi",
+        "name": "Zhaluzi",
+        "group": "zhaluzi",
+        "size": {
+            "min": 1000, "max": 1000
+        },
+        "frame": [],
+        "customization": [
+            "dark",
+            "painted",
+            "white"
+        ]
+    },
+    {
+        "type": "glass_1m",
+        "name": "Glass 1m",
+        "group": "glass",
+        "size": {
+            "min": 1000, "max": 1000
+        },
+        "frame": [
+            {
+                "type": "glass_1m_frame",
+                "name": "Glass 1m frame",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "glass_1m_glass",
+                "name": "Glass 1m glass",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": []
+    },
+    {
+        "type": "glass_2m",
+        "name": "Glass 2m",
+        "group": "glass",
+        "size": {
+            "min": 2000, "max": 2000
+        },
+        "frame": [
+            {
+                "type": "glass_2m_frame",
+                "name": "Glass 2m frame",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "glass_2m_glass",
+                "name": "Glass 2m glass",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": []
+    },
+    {
+        "type": "glass_door_2m",
+        "name": "Glass panel 2 sections",
+        "group": "glass_doors",
+        "size": {
+            "min": 1500, "max": 2000
+        },
+        "frame": [
+            {
+                "type": "glass_door_2m_frame",
+                "name": "Glass door 2m frame",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "glass_door_2m_glass",
+                "name": "Glass door 2m glass",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": []
+    },
+    {
+        "type": "glass_door_3m",
+        "name": "Glass panel 3 sections",
+        "group": "glass_doors",
+        "size": {
+            "min": 2500, "max": 3000
+        },
+        "frame": [
+            {
+                "type": "glass_door_3m_frame",
+                "name": "Glass door 3m frame",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "glass_door_3m_glass",
+                "name": "Glass door 3m glass",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": []
+    },
+    {
+        "type": "glass_door_4m",
+        "name": "Glass panel 4 sections",
+        "group": "glass_doors",
+        "size": {
+            "min": 3500, "max": 4000
+        },
+        "frame": [
+            {
+                "type": "glass_door_4m_frame",
+                "name": "Glass door 4m frame",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "glass_door_4m_glass",
+                "name": "Glass door 4m glass",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": []
+    },
+    // ###BLOCKHUT
+    {
+        "type": "wall_blockhut",
+        "name": "Blockhut",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "blockhut_logs",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "painted",
+            "white"
+        ]
+    },
+    {
+        "type": "wall_blockhut_door_left",
+        "name": "Blockhut door left",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "blockhut_logs",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_door_left",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_door",
+            "painted",
+            "painted_door",
+            "white",
+            "white_door"
+        ]
+    },
+    {
+        "type": "wall_blockhut_door_right",
+        "name": "Blockhut door right",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "blockhut_logs",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_door_right",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_door",
+            "painted",
+            "painted_door",
+            "white",
+            "white_door"
+        ]
+    },
+    {
+        "type": "wall_blockhut_double_door",
+        "name": "Blockhut double doors",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "blockhut_logs",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_double_door_cadre_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_double_door",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_door",
+            "painted",
+            "painted_door",
+            "white",
+            "white_door"
+        ]
+    },
+    {
+        "type": "wall_blockhut_garage_door",
+        "name": "Blockhut garage door",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "blockhut_logs",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "garage_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "garage_door",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_door",
+            "painted",
+            "painted_door",
+            "white",
+            "white_door"
+        ]
+    },
+    {
+        "type": "wall_blockhut_window_800x1200",
+        "name": "Blockhut window 800x1200",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "blockhut_logs",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "window_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_window",
+            "painted",
+            "painted_window",
+            "white",
+            "white_window"
+        ]
+    },
+    {
+        "type": "wall_blockhut_window2_800x1200",
+        "name": "Blockhut window (2) 800x1200",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "blockhut_logs",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "left_window2_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "right_window2_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_window",
+            "painted",
+            "painted_window",
+            "white",
+            "white_window"
+        ]
+    },
+    {
+        "type": "wall_blockhut_window_door_left",
+        "name": "Blockhut window with door left",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "blockhut_logs",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "left_wood_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "left_wood_door_left",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "right_window_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_door",
+            "dark_window",
+            "painted",
+            "painted_door",
+            "painted_window",
+            "white",
+            "white_door",
+            "white_window"
+        ]
+    },
+    {
+        "type": "wall_blockhut_window_door_right",
+        "name": "Blockhut window with door right",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "blockhut_logs",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "right_wood_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "right_wood_door_right",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "left_window_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_door",
+            "dark_window",
+            "painted",
+            "painted_door",
+            "painted_window",
+            "white",
+            "white_door",
+            "white_window"
+        ]
+    },
+    // ### Potdeksel
+    // ============================================================================================================
+    // ### Potdeksel
+    {
+        "type": "wall_potdeksel",
+        "name": "Potdeksel",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "frame_potdeksel",
+                "size": {
+                    "min": 100,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_potdeksel_1",
+                "size": {
+                    "min": 700,
+                    "max": 1349
+                }
+            },
+            {
+                "type": "frame_potdeksel_2",
+                "size": {
+                    "min": 1350,
+                    "max": 1999
+                }
+            },
+            {
+                "type": "frame_potdeksel_3",
+                "size": {
+                    "min": 2000,
+                    "max": 2649
+                }
+            },
+            {
+                "type": "frame_potdeksel_4",
+                "size": {
+                    "min": 2650,
+                    "max": 3299
+                }
+            },
+            {
+                "type": "frame_potdeksel_5",
+                "size": {
+                    "min": 3300,
+                    "max": 3949
+                }
+            },
+            {
+                "type": "frame_potdeksel_6",
+                "size": {
+                    "min": 3950,
+                    "max": 4599
+                }
+            },
+            {
+                "type": "frame_potdeksel_7",
+                "size": {
+                    "min": 4600,
+                    "max": 5249
+                }
+            },
+            {
+                "type": "frame_potdeksel_8",
+                "size": {
+                    "min": 5250,
+                    "max": 5899
+                }
+            },
+            {
+                "type": "frame_potdeksel_9",
+                "size": {
+                    "min": 5900,
+                    "max": 6550
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "painted"
+        ]
+    },
+    {
+        "type": "wall_potdeksel_door_left",
+        "name": "Potdeksel door left",
+        "size": {
+            "min": 1000,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "wood_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_door_left",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_potdeksel_door",
+                "size": {
+                    "min": 1200,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_potdeksel_door_1",
+                "size": {
+                    "min": 2400,
+                    "max": 3699
+                }
+            },
+            {
+                "type": "frame_potdeksel_door_2",
+                "size": {
+                    "min": 3700,
+                    "max": 4999
+                }
+            },
+            {
+                "type": "frame_potdeksel_door_3",
+                "size": {
+                    "min": 5000,
+                    "max": 6300
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_door",
+            "painted",
+            "painted_door",
+            "white",
+            "white_door"
+        ]
+    },
+    {
+        "type": "wall_potdeksel_door_right",
+        "name": "Potdeksel door right",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "wood_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_door_right",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_potdeksel_door",
+                "size": {
+                    "min": 1200,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_potdeksel_door_1",
+                "size": {
+                    "min": 2400,
+                    "max": 3699
+                }
+            },
+            {
+                "type": "frame_potdeksel_door_2",
+                "size": {
+                    "min": 3700,
+                    "max": 4999
+                }
+            },
+            {
+                "type": "frame_potdeksel_door_3",
+                "size": {
+                    "min": 5000,
+                    "max": 6300
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_door",
+            "painted",
+            "painted_door",
+            "white",
+            "white_door"
+        ]
+    },
+    {
+        "type": "wall_potdeksel_double_door",
+        "name": "Potdeksel double doors",
+        "size": {
+            "min": 2540,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "wood_double_door_cadre_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_double_door",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_potdeksel_doubledoor",
+                "size": {
+                    "min": 2740,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_potdeksel_doubledoor_1",
+                "size": {
+                    "min": 4040,
+                    "max": 5339
+                }
+            },
+            {
+                "type": "frame_potdeksel_doubledoor_2",
+                "size": {
+                    "min": 5340,
+                    "max": 6640
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_door",
+            "painted",
+            "painted_door",
+            "white",
+            "white_door"
+        ]
+    },
+    {
+        "type": "wall_potdeksel_garage_door",
+        "name": "Potdeksel garage door",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "garage_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "garage_door",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_potdeksel_doubledoor",
+                "size": {
+                    "min": 2740,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_potdeksel_doubledoor_1",
+                "size": {
+                    "min": 4040,
+                    "max": 5339
+                }
+            },
+            {
+                "type": "frame_potdeksel_doubledoor_2",
+                "size": {
+                    "min": 5340,
+                    "max": 6640
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_door",
+            "painted",
+            "painted_door",
+            "white",
+            "white_door"
+        ]
+    },
+    {
+        "type": "wall_potdeksel_window_800x1200",
+        "name": "Potdeksel window 800x1200",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "window_800x1200",
+                "size": {
+                    "min": 840,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_potdeksel_window",
+                "size": {
+                    "min": 1040,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_potdeksel_window_1",
+                "size": {
+                    "min": 2340,
+                    "max": 3639
+                }
+            },
+            {
+                "type": "frame_potdeksel_window_2",
+                "size": {
+                    "min": 3640,
+                    "max": 4939
+                }
+            },
+            {
+                "type": "frame_potdeksel_window_3",
+                "size": {
+                    "min": 4940,
+                    "max": 6240
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_window",
+            "painted",
+            "painted_window",
+            "white",
+            "white_window"
+        ]
+    },
+    {
+        "type": "wall_potdeksel_window2_800x1200",
+        "name": "Potdeksel window (2) 800x1200",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "left_window2_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "right_window2_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_potdeksel_window2",
+                "size": {
+                    "min": 1980,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_potdeksel_window2_1",
+                "size": {
+                    "min": 3780,
+                    "max": 6630
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_window",
+            "painted",
+            "painted_window",
+            "white",
+            "white_window"
+        ]
+    },
+    {
+        "type": "wall_potdeksel_window_door_left",
+        "name": "Potdeksel window with door left",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "left_wood_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "left_wood_door_left",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "right_window_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_potdeksel_door_window",
+                "size": {
+                    "min": 1980,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_potdeksel_door_window_1",
+                "size": {
+                    "min": 3780,
+                    "max": 6630
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_door",
+            "dark_window",
+            "painted",
+            "painted_door",
+            "painted_window",
+            "white",
+            "white_door",
+            "white_window"
+        ]
+    },
+    {
+        "type": "wall_potdeksel_window_door_right",
+        "name": "Potdeksel window with door right",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "right_wood_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "right_wood_door_right",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "left_window_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_potdeksel_window_door",
+                "size": {
+                    "min": 1980,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_potdeksel_window_door_1",
+                "size": {
+                    "min": 3780,
+                    "max": 6630
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_door",
+            "dark_window",
+            "painted",
+            "painted_door",
+            "painted_window",
+            "white",
+            "white_door",
+            "white_window"
+        ]
+    },
+    // ### Potdeksel2
+    // ================================================================================================
+    {
+        "type": "wall_potdeksel2",
+        "name": "Potdeksel (2)",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "frame_potdeksel",
+                "size": {
+                    "min": 100,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_potdeksel_1",
+                "size": {
+                    "min": 700,
+                    "max": 1349
+                }
+            },
+            {
+                "type": "frame_potdeksel_2",
+                "size": {
+                    "min": 1350,
+                    "max": 1999
+                }
+            },
+            {
+                "type": "frame_potdeksel_3",
+                "size": {
+                    "min": 2000,
+                    "max": 2649
+                }
+            },
+            {
+                "type": "frame_potdeksel_4",
+                "size": {
+                    "min": 2650,
+                    "max": 3299
+                }
+            },
+            {
+                "type": "frame_potdeksel_5",
+                "size": {
+                    "min": 3300,
+                    "max": 3949
+                }
+            },
+            {
+                "type": "frame_potdeksel_6",
+                "size": {
+                    "min": 3950,
+                    "max": 4599
+                }
+            },
+            {
+                "type": "frame_potdeksel_7",
+                "size": {
+                    "min": 4600,
+                    "max": 5249
+                }
+            },
+            {
+                "type": "frame_potdeksel_8",
+                "size": {
+                    "min": 5250,
+                    "max": 5899
+                }
+            },
+            {
+                "type": "frame_potdeksel_9",
+                "size": {
+                    "min": 5900,
+                    "max": 6550
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_inner",
+            "painted",
+            "painted_inner"
+        ]
+    },
+    {
+        "type": "wall_potdeksel2_door_left",
+        "name": "Potdeksel (2) door left",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "wood_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_door_left",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_inner",
+            "dark_door",
+            "painted",
+            "painted_inner",
+            "painted_door",
+            "white",
+            "white_door"
+        ]
+    },
+    {
+        "type": "wall_potdeksel2_door_right",
+        "name": "Potdeksel (2) door right",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "wood_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_door_right",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_inner",
+            "dark_door",
+            "painted",
+            "painted_inner",
+            "painted_door",
+            "white",
+            "white_door"
+        ]
+    },
+    {
+        "type": "wall_potdeksel2_double_door",
+        "name": "Potdeksel (2) double doors",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "wood_double_door_cadre_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_double_door",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_inner",
+            "dark_door",
+            "painted",
+            "painted_inner",
+            "painted_door",
+            "white",
+            "white_door"
+        ]
+    },
+    {
+        "type": "wall_potdeksel2_garage_door",
+        "name": "Potdeksel (2) garage door",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "garage_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "garage_door",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_inner",
+            "dark_door",
+            "painted",
+            "painted_inner",
+            "painted_door",
+            "white",
+            "white_door"
+        ]
+    },
+    {
+        "type": "wall_potdeksel2_window_800x1200",
+        "name": "Potdeksel (2) window 800x1200",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "window_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_inner",
+            "dark_window",
+            "painted",
+            "painted_inner",
+            "painted_window",
+            "white",
+            "white_window"
+        ]
+    },
+    {
+        "type": "wall_potdeksel2_window2_800x1200",
+        "name": "Potdeksel (2) window (2) 800x1200",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "left_window2_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "right_window2_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_inner",
+            "dark_window",
+            "painted",
+            "painted_inner",
+            "painted_window",
+            "white",
+            "white_window"
+        ]
+    },
+    {
+        "type": "wall_potdeksel2_window_door_left",
+        "name": "Potdeksel (2) window with door left",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "left_wood_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "left_wood_door_left",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "right_window_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_inner",
+            "dark_door",
+            "dark_window",
+            "painted",
+            "painted_inner",
+            "painted_door",
+            "painted_window",
+            "white",
+            "white_door",
+            "white_window"
+        ]
+    },
+    {
+        "type": "wall_potdeksel2_window_door_right",
+        "name": "Potdeksel (2) window with door right",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "right_wood_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "right_wood_door_right",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "left_window_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_inner",
+            "dark_door",
+            "dark_window",
+            "painted",
+            "painted_inner",
+            "painted_door",
+            "painted_window",
+            "white",
+            "white_door",
+            "white_window"
+        ]
+    },
+    // ### Bricks Potdeksel
+    // =========================================================================================================
+    {
+        "type": "brick_potdeksel",
+        "name": "Bricks Potdeksel",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "bricks",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel",
+                "size": {
+                    "min": 100,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_1",
+                "size": {
+                    "min": 700,
+                    "max": 1349
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_2",
+                "size": {
+                    "min": 1350,
+                    "max": 1999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_3",
+                "size": {
+                    "min": 2000,
+                    "max": 2649
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_4",
+                "size": {
+                    "min": 2650,
+                    "max": 3299
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_5",
+                "size": {
+                    "min": 3300,
+                    "max": 3949
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_6",
+                "size": {
+                    "min": 3950,
+                    "max": 4599
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_7",
+                "size": {
+                    "min": 4600,
+                    "max": 5249
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_8",
+                "size": {
+                    "min": 5250,
+                    "max": 5899
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_9",
+                "size": {
+                    "min": 5900,
+                    "max": 6550
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "painted",
+            "vezelplaat"
+        ]
+    },
+    {
+        "type": "brick_potdeksel_door_left",
+        "name": "Bricks Potdeksel door left",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "bricks_door",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_door_left",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_door",
+                "size": {
+                    "min": 100,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_door_1",
+                "size": {
+                    "min": 2400,
+                    "max": 3699
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_door_2",
+                "size": {
+                    "min": 3700,
+                    "max": 4999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_door_3",
+                "size": {
+                    "min": 5000,
+                    "max": 6300
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_door",
+            "painted",
+            "painted_door",
+            "white",
+            "white_door",
+            "vezelplaat"
+        ]
+    },
+    {
+        "type": "brick_potdeksel_door_right",
+        "name": "bricks Potdeksel door right",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "bricks_door",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_door_right",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_door",
+                "size": {
+                    "min": 100,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_door_1",
+                "size": {
+                    "min": 2400,
+                    "max": 3699
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_door_2",
+                "size": {
+                    "min": 3700,
+                    "max": 4999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_door_3",
+                "size": {
+                    "min": 5000,
+                    "max": 6300
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_door",
+            "painted",
+            "painted_door",
+            "white",
+            "white_door",
+            "vezelplaat"
+        ]
+    },
+    {
+        "type": "brick_potdeksel_double_door",
+        "name": "bricks Potdeksel double doors",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "bricks_double_door",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_double_door_cadre_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_double_door",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_doubledoor",
+                "size": {
+                    "min": 100,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_doubledoor_1",
+                "size": {
+                    "min": 4040,
+                    "max": 5339
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_doubledoor_2",
+                "size": {
+                    "min": 5340,
+                    "max": 6640
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_door",
+            "painted",
+            "painted_door",
+            "white",
+            "white_door",
+            "vezelplaat"
+        ]
+    },
+    {
+        "type": "brick_potdeksel_garage_door",
+        "name": "bricks Potdeksel garage door",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "bricks_garage_door",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "garage_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "garage_door",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_doubledoor",
+                "size": {
+                    "min": 100,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_doubledoor_1",
+                "size": {
+                    "min": 4040,
+                    "max": 5339
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_doubledoor_2",
+                "size": {
+                    "min": 5340,
+                    "max": 6640
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_door",
+            "painted",
+            "painted_door",
+            "white",
+            "white_door",
+            "vezelplaat"
+        ]
+    },
+    {
+        "type": "brick_potdeksel_window_800x1200",
+        "name": "bricks Potdeksel window 800x1200",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "bricks",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "window_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_window",
+                "size": {
+                    "min": 100,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_window_1",
+                "size": {
+                    "min": 2340,
+                    "max": 3639
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_window_2",
+                "size": {
+                    "min": 3640,
+                    "max": 4939
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_window_3",
+                "size": {
+                    "min": 4940,
+                    "max": 6240
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_window",
+            "painted",
+            "painted_window",
+            "white",
+            "white_window",
+            "vezelplaat"
+        ]
+    },
+    {
+        "type": "brick_potdeksel_window2_800x1200",
+        "name": "bricks Potdeksel window (2) 800x1200",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "bricks",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "left_window2_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "right_window2_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_window2",
+                "size": {
+                    "min": 100,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_window2_1",
+                "size": {
+                    "min": 3780,
+                    "max": 6630
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_window",
+            "painted",
+            "painted_window",
+            "white",
+            "white_window",
+            "vezelplaat"
+        ]
+    },
+    {
+        "type": "brick_potdeksel_window_door_left",
+        "name": "bricks Potdeksel window with door left",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "bricks_door_left",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "left_wood_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "left_wood_door_left",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "right_window_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_door_window",
+                "size": {
+                    "min": 100,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_door_window_1",
+                "size": {
+                    "min": 3780,
+                    "max": 6630
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_door",
+            "dark_window",
+            "painted",
+            "painted_door",
+            "painted_window",
+            "white",
+            "white_door",
+            "white_window",
+            "vezelplaat"
+        ]
+    },
+    {
+        "type": "brick_potdeksel_window_door_right",
+        "name": "bricks Potdeksel window with door right",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "bricks_door_right",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "right_wood_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "right_wood_door_right",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "left_window_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_window_door",
+                "size": {
+                    "min": 100,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_window_door_1",
+                "size": {
+                    "min": 3780,
+                    "max": 6630
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_door",
+            "dark_window",
+            "painted",
+            "painted_door",
+            "painted_window",
+            "white",
+            "white_door",
+            "white_window",
+            "vezelplaat"
+        ]
+    },
+    // ### Bricks Potdeksel2
+    // ====================================================================================================
+    {
+        "type": "brick_potdeksel2",
+        "name": "brick Potdeksel (2)",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "bricks",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_1",
+                "size": {
+                    "min": 100,
+                    "max": 699
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_2",
+                "size": {
+                    "min": 700,
+                    "max": 1349
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_3",
+                "size": {
+                    "min": 1350,
+                    "max": 1999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_4",
+                "size": {
+                    "min": 2000,
+                    "max": 2649
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_5",
+                "size": {
+                    "min": 2650,
+                    "max": 3299
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_6",
+                "size": {
+                    "min": 3300,
+                    "max": 3949
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_7",
+                "size": {
+                    "min": 3950,
+                    "max": 4599
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_8",
+                "size": {
+                    "min": 4600,
+                    "max": 5250
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_inner",
+            "painted",
+            "painted_inner",
+            "vezelplaat"
+        ]
+    },
+    {
+        "type": "brick_potdeksel2_door_left",
+        "name": "brick Potdeksel (2) door left",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "bricks_door",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_door_left",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_door",
+                "size": {
+                    "min": 100,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_inner",
+            "dark_door",
+            "painted",
+            "painted_inner",
+            "painted_door",
+            "white",
+            "white_door",
+            "vezelplaat"
+        ]
+    },
+    {
+        "type": "brick_potdeksel2_door_right",
+        "name": "brick Potdeksel (2) door right",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "bricks_door",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_door_right",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_door",
+                "size": {
+                    "min": 100,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_inner",
+            "dark_door",
+            "painted",
+            "painted_inner",
+            "painted_door",
+            "white",
+            "white_door",
+            "vezelplaat"
+        ]
+    },
+    {
+        "type": "brick_potdeksel2_double_door",
+        "name": "brick Potdeksel (2) double doors",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "bricks_double_door",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_double_door_cadre_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "wood_double_door",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_doubledoor",
+                "size": {
+                    "min": 100,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_inner",
+            "dark_door",
+            "painted",
+            "painted_inner",
+            "painted_door",
+            "white",
+            "white_door",
+            "vezelplaat"
+        ]
+    },
+    {
+        "type": "brick_potdeksel2_garage_door",
+        "name": "brick Potdeksel (2) garage door",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "bricks_garage_door",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "garage_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "garage_door",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_doubledoor",
+                "size": {
+                    "min": 100,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_inner",
+            "dark_door",
+            "painted",
+            "painted_inner",
+            "painted_door",
+            "white",
+            "white_door",
+            "vezelplaat"
+        ]
+    },
+    {
+        "type": "brick_potdeksel2_window_800x1200",
+        "name": "brick Potdeksel (2) window 800x1200",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "bricks",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "window_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_window",
+                "size": {
+                    "min": 100,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_inner",
+            "dark_window",
+            "painted",
+            "painted_inner",
+            "painted_window",
+            "white",
+            "white_window",
+            "vezelplaat"
+        ]
+    },
+    {
+        "type": "brick_potdeksel2_window2_800x1200",
+        "name": "Potdeksel (2) window (2) 800x1200",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "bricks",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "left_window2_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "right_window2_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_window2",
+                "size": {
+                    "min": 100,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_inner",
+            "dark_window",
+            "painted",
+            "painted_inner",
+            "painted_window",
+            "white",
+            "white_window",
+            "vezelplaat"
+        ]
+    },
+    {
+        "type": "brick_potdeksel2_window_door_left",
+        "name": "brick Potdeksel (2) window with door left",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "bricks_door_left",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "left_wood_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "left_wood_door_left",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "right_window_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_door_window",
+                "size": {
+                    "min": 100,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_inner",
+            "dark_door",
+            "dark_window",
+            "painted",
+            "painted_inner",
+            "painted_door",
+            "painted_window",
+            "white",
+            "white_door",
+            "white_window",
+            "vezelplaat"
+        ]
+    },
+    {
+        "type": "brick_potdeksel2_window_door_right",
+        "name": "brick Potdeksel (2) window with door right",
+        "size": {
+            "min": 0,
+            "max": 999999999
+        },
+        "frame": [
+            {
+                "type": "bricks_door_right",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "right_wood_door_frame_2200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "right_wood_door_right",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "left_window_800x1200",
+                "size": {
+                    "min": 0,
+                    "max": 999999999
+                }
+            },
+            {
+                "type": "frame_brick_potdeksel_window_door",
+                "size": {
+                    "min": 100,
+                    "max": 999999999
+                }
+            }
+        ],
+        "customization": [
+            "dark",
+            "dark_inner",
+            "dark_door",
+            "dark_window",
+            "painted",
+            "painted_inner",
+            "painted_door",
+            "painted_window",
+            "white",
+            "white_door",
+            "white_window",
+            "vezelplaat"
+        ]
+    }
+]

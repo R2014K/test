@@ -1,0 +1,155 @@
+{
+    "type": "frame_brick_potdeksel",
+
+    "textures": [
+        {
+            "name": "texture_wood",
+            "url": "./assets/textures/wood/wood_texture_base_baseColor.jpg"
+        },
+        {
+            "name": "texture_wood_light",
+            "url": "./assets/textures/wood/wood_texture_light_baseColor.jpg"
+        },
+        {
+            "name": "texture_wood_black",
+            "url": "./assets/textures/wood/wood_texture_black_baseColor.jpg"
+        },
+        {
+            "name": "texture_wood_normal",
+            "url": "./assets/textures/wood/wood_texture_normal.jpg"
+        },
+        {
+            "name": "texture_wood_roughness",
+            "url": "./assets/textures/wood/wood_texture_roughness.png"
+        }
+    ],
+    "models": [
+        {
+            "name": "log_50x70x1000",
+            "url": "./assets/models/wall/log_50x70x1000.obj"
+        }
+    ],
+    "materials": [
+        {
+            "name": "material_wood",
+            "type": "standart",
+
+            "map": "texture_wood",
+            "normalMap": "texture_wood_normal",
+            "metalness": 0
+        },
+        {
+            "name": "material_wood_light",
+            "type": "standart",
+
+            "map": "texture_wood_light",
+            "normalMap": "texture_wood_normal",
+            "roughness": 1,
+            "roughnessMap": "texture_wood_roughness",
+            "metalness": 0
+        }
+    ],
+    "objects": [
+        {
+            "name": "bottom", 
+            "model": "log_50x70x1000",
+            "material": "material_wood"
+        },
+        {
+            "name": "top", 
+            "model": "log_50x70x1000",
+            "material": "material_wood",
+            "rotation": {
+                "x": 180, "y": 0, "z": 0
+            }
+        },
+        {
+            "name": "left", 
+            "model": "log_50x70x1000",
+            "material": "material_wood",
+            "rotation": {
+                "x": 0, "y": 180, "z": 90
+            }
+        },
+        {
+            "name": "right", 
+            "model": "log_50x70x1000",
+            "material": "material_wood",
+            "rotation": {
+                "x": 0, "y": 0, "z": 90
+            }
+        }
+    ],
+
+    "parts": [
+        {
+            "object": "bottom",
+            "scaling": true,
+            "initial": {
+                "x": 1000,
+                "y": 0,
+                "z": 0
+            },
+            "relative": {
+                "x": { "a": 0, "b": 0 },
+                "y": { "a": 0, "b": 400 },
+                "z": { "a": 0.5, "b": -60}
+            }
+        },
+        {
+            "object": "top",
+            "scaling": true,
+            "initial": {
+                "x": 1000,
+                "y": 0,
+                "z": 0
+            },
+            "relative": {
+                "x": { "a": 0, "b": 0 },
+                "y": { "a": 1, "b": 0 },
+                "z": { "a": 0.5, "b": -60}
+            }
+        },
+        {
+            "object": "left",
+            "scaling": true,
+            "initial": {
+                "x": 0,
+                "y": 1000,
+                "z": 0
+            },
+            "oversize": {
+                "x": 0,
+                "y": 500,
+                "z": 0
+            },
+            "relative": {
+                "x": { "a": 0, "b": 0 },
+                "y": { "a": 0, "b": 450 },
+                "z": { "a": 0.5, "b": -60}
+            }
+        },
+        {
+            "object": "right",
+            "scaling": true,
+            "initial": {
+                "x": 0,
+                "y": 1000,
+                "z": 0
+            },
+            "oversize": {
+                "x": 0,
+                "y": 500,
+                "z": 0
+            },
+            "relative": {
+                "x": { "a": 1, "b": 0 },
+                "y": { "a": 0, "b": 450 },
+                "z": { "a": 0.5, "b": -60}
+            }
+        }
+    ],
+    "customizations": [
+    ]
+}
+

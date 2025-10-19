@@ -1,0 +1,67 @@
+// TODO: REMOVE
+
+// ASSET (texture or model)
+// {
+//     "name": string,
+//     "url": string,
+// }
+// MATERIAL for objects
+// {
+//     "name": string, // name of material ("material_wood" as example)
+//     "type": "standart", // type of matereial: "standart", "phong" or "physics"
+//     // Optional parameters down
+//     "color": "#ffffff", // base color of material
+//     "map": "texture_wood", // texture (asset) name to use as main
+//     "normalMap": "texture_wood_normal", // texture (asset) name to use as normals
+//     "emissive": "#222222",
+//     "roughness": 1,
+//     "metalness": 0.3,
+//     "opacity": 1,
+//     "transparent": false
+// }
+// OBJECTS
+// {
+//     "name": string, // name of object
+//     "model": string, // model (asset) name to use as mesh
+//     "material": string, // material name to use ("material_wood" as example)
+//     "position"?: { // offset position for model
+//         "x": number,
+//         "y": number,
+//         "z": number
+//     }
+//     "rotation"?: { // rotation for model in degree
+//         "x": number,
+//         "y": number,
+//         "z": number 
+//     }
+//     "scale"?: { // scale for model
+//         "x": number,
+//         "y": number,
+//         "z": number 
+//     }
+// }
+[
+    // There is a list of sections that used for 3d visualization of walls
+    //
+    // TEMPLATE:
+    // {
+    //     "textures"?: [], // Texture assets to use in materials
+    //     "models"?: [], // Model assets to use in objects
+    //     "materials"?: [], // Materials to use in objects
+    //     "objects"?: [], // List of objects to use in this section
+    //
+    //     "type": string, // type name of section
+    //     "frames": [ // List of URL to frame configs of this section (frame as example)
+    //     ],
+    //     "sections"?: [ // List of objects with initial sizes to use as main models
+    //         {
+    //             "object": string, // object name from previous array to use as main model
+    //             "initial": { // initial sizes of object to make scale of (in mm)
+    //                 "x": number, // width
+    //                 "y": number, // height
+    //                 "z": number, // just 0, ignored
+    //             }
+    //         }
+    //     ],
+    // }
+]

@@ -1,0 +1,141 @@
+{
+    "type": "bricks_garage_door",
+
+    "textures": [
+        {
+            "name": "texture_bricks",
+            "url": "./assets/textures/bricks/bricks_baseColor_dark.jpg"
+        },
+        {
+            "name": "texture_bricks_normal",
+            "url": "./assets/textures/bricks/bricks_normal.jpg"
+        },
+        {
+            "name": "texture_bricks_roughness",
+            "url": "./assets/textures/bricks/bricks_roughness.png"
+        },
+        {
+            "name": "texture_vezelplaat",
+            "url": "./assets/textures/bricks/vezelplaat_base_color.jpg"
+        }
+    ],
+    "models": [
+        {
+            "name": "brick_wall_1m",
+            "url": "./assets/models/common/brick_wall_1m.obj"
+        }
+    ],
+    "materials": [
+        {
+            "name": "material_bricks",
+            "type": "standart",
+
+            "map": "texture_bricks",
+            "normalMap": "texture_bricks_normal",
+            "roughnessMap": "texture_bricks_roughness",
+            "metalness": 0
+        },
+        {
+            "name": "material_vezelplaat",
+            "type": "standart",
+
+            "map": "texture_vezelplaat",
+            "normalMap": "texture_bricks_normal",
+            // "roughnessMap": "texture_bricks_roughness",
+            "metalness": 0
+        }
+    ],
+    "objects": [
+        {
+            "name": "bricks_wall_left",
+            "model": "brick_wall_1m",
+            "material": "material_bricks",
+            "scale": {
+                "x": 1, "y": 1, "z": 1 
+            }
+        },
+        {
+            "name": "bricks_wall_right",
+            "model": "brick_wall_1m",
+            "material": "material_bricks",
+            "scale": {
+                "x": -1, "y": 1, "z": 1
+            }
+        }
+    ],
+    "meshes": [
+        {
+            "name": "bricks_wall_box",
+            "type": "box",
+            "size": {
+                "x": 1.1, "y": 0.5, "z": 1
+            },
+            "position": {
+                "x": 0.5, "y": 0.15, "z": 0
+            }
+        }
+    ],
+    "parts": [
+        {
+            "object": "bricks_wall_left",
+            "scaling": true,
+            "initial": {
+                "x": 2000,
+                "y": 0,
+                "z": 0
+            },
+            "oversize": {
+                "x": 2540,
+                "y": 0,
+                "z": 0
+            },
+            "relative": {
+                "z": { "a": 0.5, "b": -95 }
+            },
+            "materialScaling": true
+        },
+        {
+            "object": "bricks_wall_right",
+            "scaling": true,
+            "initial": {
+                "x": 2000,
+                "y": 0,
+                "z": 0
+            },
+            "oversize": {
+                "x": 2540,
+                "y": 0,
+                "z": 0
+            },
+            "relative": {
+                "x": { "a": 1, "b": 0 },
+                "z": { "a": 0.5, "b": -95 }
+            },
+            "materialScaling": true
+        }
+    ],
+    "cuts": [
+        {
+            "object": "bricks_wall_box",
+            "scaling": true,
+            "initial": {
+                "x": 1000,
+                "y": 0,
+                "z": 0
+            }
+        }
+    ],
+    "customizations": [
+        {
+            "name": "vezelplaat",
+            "object": "bricks_wall_left",
+            "material": "material_vezelplaat"
+        },
+        {
+            "name": "vezelplaat",
+            "object": "bricks_wall_right",
+            "material": "material_vezelplaat"
+        }
+    ]
+}
+

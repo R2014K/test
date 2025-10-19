@@ -1,0 +1,32 @@
+// Main scene configuration
+{
+    // Scene HDRi texture
+    "hdri": "./assets/environment/cedar_bridge_05k.hdr",
+    //"hdri": "./assets/environment/medieval_cafe_1k.hdr",
+    // This setting will override HDRi texture
+    "modelview": true,
+    // Scene background color
+    "background": "#dddddd",
+    // Camera properties
+    "camera": {
+        // Field of view
+        "fov": 30,
+        "position": {
+            "x": 0,
+            "y": 4,
+            "z": 18 
+        },
+        "target": {
+            "x": 0,
+            "y": 2,
+            "z": 0
+        }
+    },
+    "cameraFocusDistance": 12,
+    // Scale of house elements
+    "houseScale": 0.001,
+    // Environment config
+    "environment": "./configs/3d/environment.json",
+    // House elements config
+    "house": "./configs/3d/house.json"
+}

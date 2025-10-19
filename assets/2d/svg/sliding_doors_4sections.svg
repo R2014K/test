@@ -1,0 +1,11 @@
+<svg width="246" height="13" viewBox="0 0 246 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="246" height="13" fill="#3A9CFC"/>
+<rect x="117.852" y="7.40909" width="66" height="1" fill="white" stroke="white"/>
+<mask id="path-3-inside-1_2001_11" fill="white">
+<path d="M179 9.90909L246 9.90909V11.9091L179 11.9091V9.90909Z"/>
+</mask>
+<path d="M179 9.90909L246 9.90909V11.9091L179 11.9091V9.90909Z" fill="white"/>
+<path d="M246 10.9091L179 10.9091V12.9091L246 12.9091V10.9091Z" fill="white" mask="url(#path-3-inside-1_2001_11)"/>
+<rect x="59.6245" y="4.40909" width="66" height="1" fill="white" stroke="white"/>
+<rect x="0.5" y="1.40909" width="66" height="1" fill="white" stroke="white"/>
+</svg>

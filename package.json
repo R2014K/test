@@ -1,0 +1,35 @@
+{
+  "name": "3configurator",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "webpack",
+    "start": "webpack serve --open",
+    "configs": "node jsonc-compile.js --input configs --output dist/configs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "eventemitter3": "^5.0.1",
+    "three": "^0.166.1",
+    "three-bvh-csg": "^0.0.16",
+    "three-csg-ts": "^3.2.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.166.0",
+    "clean-webpack-plugin": "^4.0.0",
+    "copy-webpack-plugin": "^12.0.2",
+    "html-webpack-plugin": "^5.6.0",
+    "jsonc": "^2.0.0",
+    "minimist": "^1.2.8",
+    "ts-loader": "^9.5.1",
+    "typescript": "^5.5.3",
+    "webpack": "^5.92.1",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^5.0.4",
+    "webpack-shell-plugin-next": "^2.3.1"
+  }
+}

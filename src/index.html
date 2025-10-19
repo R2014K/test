@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Three.js with TypeScript and Webpack</title>
+  </head>
+  <body style="gap: 10px; display: flex; flex-direction: column">
+    <div style="display: flex; flex-direction: row; gap: 10px">
+
+      <div>
+        <label for="width">Width:</label>
+        <input type="number" id="width"  min="1914"  name="width" value="1914" />
+      </div>
+      <div style=" display: none;">
+        <label for="height">Height:</label>
+        <input type="number" id="height" name="height" value="3000" />
+      </div>
+      <div>
+        <label for="depth">Length:</label>
+        <input type="number" id="depth" min="1330" name="depth" value="2330" />
+      </div>
+        <div style=" display: none;">
+        <div>
+            <label for="overhangBack">Back:</label>
+            <input type="number" id="overhangBack" name="overhangBack" value="500" />
+        </div>
+        <div>
+            <label for="overhangFront">Front:</label>
+            <input type="number" id="overhangFront" name="overhangFront" value="500" />
+        </div>
+        <div>
+            <label for="overhangLeft">Left:</label>
+            <input type="number" id="overhangLeft" name="overhangLeft" value="500" />
+        </div>
+        <div>
+            <label for="overhangRight">Right:</label>
+            <input type="number" id="overhangRight" name="overhangRight" value="500" />
+        </div>
+        </div>
+      <div>
+        <button id="changeSizeButton">Change Size</button>
+      </div>
+        <select name="roofMaterial" id="roofMaterial">
+            <option value="leien dak">SILESTONE_BCR_BASE</option>
+            <option value="isolated plates" selected>SILESTONE_CUE_BASE</option>
+            <option value="tiles">SILESTONE_GCT_BASE</option>
+            <option value="red tiles">SILESTONE_DGJ_BASE</option>
+        </select>
+        <div>
+            <button id="changeRoofMaterialButton">Change material</button>
+        </div>
+    </div>
+
+    <div style="display: none; flex-direction: row; gap: 10px; flex-wrap: wrap;">
+        <div>
+            Fix size:
+        </div>
+        <div>
+            <label for="fixLeft">Left:</label>
+            <input type="number" id="fixLeft" name="fixLeft" value="0" />
+        </div>
+        <div>
+            <label for="fixRight">Right:</label>
+            <input type="number" id="fixRight" name="fixRight" value="0" />
+        </div>
+        <div>
+            <label for="fixFront">Front:</label>
+            <input type="number" id="fixFront" name="fixFront" value="0" />
+        </div>
+        <div>
+            <label for="fixBack">Back:</label>
+            <input type="number" id="fixBack" name="fixBack" value="0" />
+        </div>
+        <div>
+            <button id="fixButton">FIX!</button>
+        </div>
+    </div>
+
+    <div style="display: none; flex-direction: row; gap: 10px; flex-wrap: wrap;">
+      <div>
+        <label for="column">Column:</label>
+        <input type="number" id="column" name="column" value="200" />
+      </div>
+      <div>
+        <button id="changeColumnButton">Change column size</button>
+      </div>
+      <!-- </div>
+        <div style="display: flex; flex-direction: row; gap: 10px;"> -->
+      <div>
+        <label for="frontLimit">Wall front limit:</label>
+        <input type="number" id="frontLimit" name="frontLimit" value="4000" />
+      </div>
+      <div>
+        <label for="sideLimit">Wall side limit:</label>
+        <input type="number" id="sideLimit" name="sideLimit" value="5000" />
+      </div>
+      <div>
+        <button id="changeLimitsButton">Change limit</button>
+      </div>
+      <div>
+        <label for="innerLength">Inner Length:</label>
+        <input type="number" id="innerLength" name="innerLength" value="500" />
+      </div>
+      <div>
+        <button id="changeLengthButton">Change length</button>
+      </div>
+      <label for="roofType">Choose roof type</label>
+      <select name="roofType" id="roofType">
+        <option value="zadeldak">Zadeldak</option>
+        <option value="platdak">Platdak</option>
+      </select>
+      <div>
+        <button id="changeRoofTypeButton">Change roof type</button>
+      </div>
+
+      <select name="roofAngle" id="roofAngle">
+        <option value="30">30</option>
+        <option value="40">40</option>
+      </select>
+      <div>
+        <button id="changeRoofAngleButton">Change roof angle</button>
+      </div>
+        <div>
+            <label for="roofWallIndex">Roof Wall Index:</label>
+            <select name="roofWallIndex" id="roofWallIndex">
+                <option value="0">left</option>
+                <option value="1">right</option>
+            </select>
+
+            <label for="roofWallPanel">Roof Wall Panel:</label>
+            <select name="roofWallPanel" id="roofWallPanel">
+                <option value="empty">Empty</option>
+                <option value="sturts">Sturts</option>
+                <option value="wall">Wall</option>
+                <option value="2windows">2 Windows</option>
+                <option value="wall_2">Double Wall</option>
+                <option value="headstock">HeadStock</option>
+                <option value="1window">1 Window</option>
+                <option value="1window_2">1 Window Double Wall</option>
+            </select>
+
+            <button id="roofWallPanelButton">Apply Roof Wall Changes</button>
+            <select id="changeSidePanelWallSelect">
+                <option value="0">0</option>
+                <option value="1">180</option>
+            </select>
+<!--            Change Scale -1-->
+        </div>
+
+<!--
+      <div style="display: flex; flex-direction: column">
+        <div style="display: flex; flex-direction: column">
+          <div>
+            <label for="overhangLeft">Overhang Left</label>
+            <input
+              type="number"
+              id="overhangLeft"
+              name="overhangLeft"
+              value="500"
+            />
+          </div>
+
+          <div>
+            <label for="overhangRight">Overhang Right</label>
+            <input
+              type="number"
+              id="overhangRight"
+              name="overhangRight"
+              value="500"
+            />
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column">
+          <div>
+            <label for="overhangFront">Overhang Front</label>
+            <input
+              type="number"
+              id="overhangFront"
+              name="overhangFront"
+              value="500"
+            />
+          </div>
+
+          <div>
+            <label for="overhangBack">Overhang Back</label>
+            <input
+              type="number"
+              id="overhangBack"
+              name="overhangBack"
+              value="500"
+            />
+          </div>
+        </div>
+        <div>
+          <button id="changeOverhangButton">Change Overhang</button>
+        </div>
+      </div>
+    </div>
+-->
+    <div style="display: flex; flex-direction: row; gap: 10px">
+        <div>
+            <button id="selectWallButton">Select in 3D</button>
+        </div>
+      <div>
+        <label for="wallSelect">Wall ID: </label>
+        <select id="wallSelect" name="wallSelect">
+          <option value="">None</option>
+        </select>
+      </div>
+
+
+      <button id="changeAlign" >Change align</button>
+      <button id="deleteWall" >Delete wall</button>
+    </div>
+    <div style="display: flex; flex-direction: row; gap: 10px">
+      Add wall from [
+      <div>
+        <label for="startX">x:</label>
+        <input
+          type="number"
+          id="startX"
+          name="startX"
+          min="0"
+          ,
+          max="10"
+          ,
+          step="1"
+        />
+      </div>
+      ;
+      <div>
+        <label for="startY">y:</label>
+        <input
+          type="number"
+          id="startY"
+          name="startY"
+          min="0"
+          ,
+          max="10"
+          ,
+          step="1"
+        />
+      </div>
+      ] to [
+      <div>
+        <label for="endX">x:</label>
+        <input
+          type="number"
+          id="endX"
+          name="endX"
+          min="0"
+          ,
+          max="10"
+          ,
+          step="1"
+        />
+      </div>
+      ;
+      <div>
+        <label for="endY">y:</label>
+        <input
+          type="number"
+          id="endY"
+          name="endY"
+          min="0"
+          ,
+          max="10"
+          ,
+          step="1"
+        />
+      </div>
+      ]
+      <button id="addWall">Add</button>
+      <div></div>
+    </div>
+    <div style="display: flex; flex-direction: row; gap: 10px">
+      <div>
+        <label for="wallTypeSelect">Wall type: </label>
+        <select id="wallTypeSelect" name="wallTypeSelect">
+          <option value="empty">Empty</option>
+          <option value="empty_2">Empty 2</option>
+          <option value="wall_blockhut">Blockhut</option>
+          <option value="wall_blockhut_door_left">Blockhut door left</option>
+          <option value="wall_blockhut_door_right">Blockhut door right</option>
+          <option value="wall_blockhut_double_door">Blockhut double door</option>
+          <option value="wall_blockhut_garage_door">Blockhut garage door</option>
+          <option value="wall_blockhut_window_800x1200">Blockhut window 800x1200</option>
+          <option value="wall_blockhut_window2_800x1200">Blockhut window (2) 800x1200</option>
+          <option value="wall_blockhut_window_door_left">Blockhut window with door left</option>
+          <option value="wall_blockhut_window_door_right">Blockhut window with door right</option>
+          <option value="wall_potdeksel">Potdeksel</option>
+          <option value="wall_potdeksel_door_left">Potdeksel door left</option>
+          <option value="wall_potdeksel_door_right">Potdeksel door right</option>
+          <option value="wall_potdeksel_double_door">Potdeksel double door</option>
+          <option value="wall_potdeksel_garage_door">Potdeksel garage door</option>
+          <option value="wall_potdeksel_window_800x1200">Potdeksel window 800x1200</option>
+          <option value="wall_potdeksel_window2_800x1200">Potdeksel window (2) 800x1200</option>
+          <option value="wall_potdeksel_window_door_left">Potdeksel window with door left</option>
+          <option value="wall_potdeksel_window_door_right">Potdeksel window with door right</option>
+          <option value="wall_potdeksel2">Potdeksel (2)</option>
+          <option value="wall_potdeksel2_door_left">Potdeksel (2) door left</option>
+          <option value="wall_potdeksel2_door_right">Potdeksel (2) door right</option>
+          <option value="wall_potdeksel2_double_door">Potdeksel (2) double door</option>
+          <option value="wall_potdeksel2_garage_door">Potdeksel (2) garage door</option>
+          <option value="wall_potdeksel2_window_800x1200">Potdeksel (2) window 800x1200</option>
+          <option value="wall_potdeksel2_window2_800x1200">Potdeksel (2) window (2) 800x1200</option>
+          <option value="wall_potdeksel2_window_door_left">Potdeksel (2) window with door left</option>
+          <option value="wall_potdeksel2_window_door_right">Potdeksel (2) window with door right</option>
+          <option value="brick_potdeksel">Bricks Potdeksel</option>
+          <option value="brick_potdeksel_door_left">Bricks Potdeksel door left</option>
+          <option value="brick_potdeksel_door_right">Bricks Potdeksel door right</option>
+          <option value="brick_potdeksel_double_door">Bricks Potdeksel double door</option>
+          <option value="brick_potdeksel_garage_door">Bricks Potdeksel garage door</option>
+          <option value="brick_potdeksel_window_800x1200">Bricks Potdeksel window 800x1200</option>
+          <option value="brick_potdeksel_window2_800x1200">Bricks Potdeksel window (2) 800x1200</option>
+          <option value="brick_potdeksel_window_door_left">Bricks Potdeksel window with door left</option>
+          <option value="brick_potdeksel_window_door_right">Bricks Potdeksel window with door right</option>
+          <option value="brick_potdeksel2">Bricks Potdeksel (2)</option>
+          <option value="brick_potdeksel2_door_left">Bricks Potdeksel (2) door left</option>
+          <option value="brick_potdeksel2_door_right">Bricks Potdeksel (2) door right</option>
+          <option value="brick_potdeksel2_double_door">Bricks Potdeksel (2) double door</option>
+          <option value="brick_potdeksel2_garage_door">Bricks Potdeksel (2) garage door</option>
+          <option value="brick_potdeksel2_window_800x1200">Bricks Potdeksel (2) window 800x1200</option>
+          <option value="brick_potdeksel2_window2_800x1200">Bricks Potdeksel (2) window (2) 800x1200</option>
+          <option value="brick_potdeksel2_window_door_left">Bricks Potdeksel (2) window with door left</option>
+          <option value="brick_potdeksel2_window_door_right">Bricks Potdeksel (2) window with door right</option>
+        </select>
+      </div>
+      <button id="switchWallType" >Switch type</button>
+      <div>
+        <label for="sectionSelect">Section type: </label>
+        <select id="sectionSelect" name="sectionSelect">
+          <option value="glass_1m">Glass 1m</option>
+          <option value="glass_2m">Glass 2m</option>
+          <option value="glass_door_2m">Glass door 2m</option>
+          <option value="glass_door_3m">Glass door 3m</option>
+          <option value="glass_door_4m">Glass door 4m</option>
+          <option value="zhaluzi">Zhaluzi</option>
+        </select>
+      </div>
+      <button id="addSection">Add section</button>
+      <button id="removeSection">Remove first section</button>
+      <div>
+        <label for="separatorSelect">Separator type: </label>
+        <select id="separatorSelect" name="separatorSelect">
+          <option value="">Default (beam)</option>
+          <option value="beam">Beam</option>
+          <option value="concrete_beam">Concrete beam</option>
+        </select>
+      </div>
+    </div>
+    <div style="display: flex; flex-direction: row; gap: 10px">
+        <div style="display: flex; flex-direction: column; gap: 10px">
+            <div>
+                <input type="checkbox" id="customDark" />
+                <label for="customDark">Dark</label>
+            </div>
+            <div>
+                <input type="checkbox" id="customDarkInner" />
+                <label for="customDarkInner">Dark Inner</label>
+            </div>
+            <div>
+                <input type="checkbox" id="customDarkWindow" />
+                <label for="customDarkWindow">Dark Window</label>
+            </div>
+            <div>
+                <input type="checkbox" id="customDarkDoor" />
+                <label for="customDarkDoor">Dark Door</label>
+            </div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 10px">
+            <div>
+                <input type="checkbox" id="customPainted" />
+                <label for="customPainted">Painted</label>
+            </div>
+            <div>
+                <input type="checkbox" id="customPaintedInner" />
+                <label for="customPaintedInner">Painted Inner</label>
+            </div>
+            <div>
+                <input type="checkbox" id="customPaintedWindow" />
+                <label for="customPaintedWindow">Painted Window</label>
+            </div>
+            <div>
+                <input type="checkbox" id="customPaintedDoor" />
+                <label for="customPaintedDoor">Painted Door</label>
+            </div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 10px">
+            <div>
+                <input type="checkbox" id="customWhite" />
+                <label for="customWhite">White</label>
+            </div>
+            <div>
+                <input type="checkbox" id="customWhiteInner" />
+                <label for="customWhiteInner">White Inner</label>
+            </div>
+            <div>
+                <input type="checkbox" id="customWhiteWindow" checked />
+                <label for="customWhiteWindow">White Window</label>
+            </div>
+            <div>
+                <input type="checkbox" id="customWhiteDoor" checked />
+                <label for="customWhiteDoor">White Door</label>
+            </div>
+            <div>
+                <input type="checkbox" id="customVezelplaat" />
+                <label for="customVezelplaat">Vezelplaat</label>
+            </div>
+            <div>
+                <input type="checkbox" id="customWindowWood"/>
+                <label for="customWindowWood">Window Wood</label>
+            </div>
+
+        </div>
+        <button id="customSetButton" >Set</button>
+
+        <div>
+            <input type="checkbox" id="customMetalicRing"/>
+            <label for="customMetalicRing">Metalic Ring</label>
+        </div>
+        <button id="customSetRoofButton" >Set roof</button>
+        <div stype="display: flex; flex-direction: row; gap: 10px">
+            <label for="columnSelect">Column ID: </label>
+            <select id="columnSelect" name="columnSelect">
+                <option value="none">None</option>
+            </select>
+
+            <label for="columnTypeSelect">Column type: </label>
+            <select id="columnTypeSelect" name="columnTypeSelect">
+                <option value="empty">Wood</option>
+                <option value="empty">Concrete</option>
+            </select>
+            <button id="switchColumnType">Set</button>
+        </div>
+    </div>
+    <div style="display: flex; flex-direction: row; gap: 10px">
+        Gutter
+        <div>
+            <label for="gutterSide">Side:</label>
+            <select id="gutterSide" name="gutterSide">
+                <option value="0">Front</option>
+                <option value="1">Back</option>
+            </select>
+        </div>
+        <div style="display: flex; flex-direction: column; ">
+            <button id="gutterEnable">enable</button>
+            <button id="gutterDisable">Disable</button>
+        </div>
+        <div style="display: flex; flex-direction: column; ">
+          <div>
+            <label for="gutterOversizeLeft">Left:</label>
+            <input type="number" id="gutterOversizeLeft" name="gutterOversizeLeft" value="200" />
+          </div>
+          <div>
+            <label for="gutterOversizeRight">Right:</label>
+            <input type="number" id="gutterOversizeRight" name="gutterOversizeRight" value="200" />
+          </div>
+          <div>
+            <label for="gutterOversizeTop">Top:</label>
+            <input type="number" id="gutterOversizeTop" name="gutterOversizeTop" value="100" />
+          </div>
+          <div>
+            <label for="gutterOversizeBottom">Bottom:</label>
+            <input type="number" id="gutterOversizeBottom" name="gutterOversizeBottom" value="0" />
+          </div>
+          <!--<div>-->
+            <button id="gutterUpdateOversize">Oversize!</button>
+          <!--</div>-->
+        </div>
+        <div style="display: flex; flex-direction: column; ">
+          <div>
+            <label for="gutterBracketsStart">Start:</label>
+            <input type="number" id="gutterBracketsStart" name="gutterBracketsStart" value="60" />
+          </div>
+          <div>
+            <label for="gutterBracketsStep">Step:</label>
+            <input type="number" id="gutterBracketsStep" name="gutterBracketsStep" value="600" />
+          </div>
+          <!--<div>-->
+            <button id="gutterUpdateBrackets">Brackets!</button>
+          <!--</div>-->
+        </div>
+        <div style="display: flex; flex-direction: column; ">
+          <div>
+            <label for="gutterHoldersStart">Start:</label>
+            <input type="number" id="gutterHoldersStart" name="gutterHoldersStart" value="450" />
+          </div>
+          <div>
+            <label for="gutterHoldersStep">Step:</label>
+            <input type="number" id="gutterHoldersStep" name="gutterHoldersStep" value="1300" />
+          </div>
+          <div>
+            <label for="gutterHoldersTop">From top:</label>
+            <input type="checkbox" id="gutterHoldersTop" name="gutterHoldersTop" />
+          </div>
+          <!--<div>-->
+            <button id="gutterUpdateHolders">Holders!</button>
+          <!--</div>-->
+        </div>
+        <div style="display: flex; flex-direction: column; ">
+          <div>
+            <label for="gutterMaterial">Material:</label>
+            <select id="gutterMaterial" name="gutterMaterial">
+                <option value="zink">Zink</option>
+                <option value="zink_black">Zink Black</option>
+            </select>
+          </div>
+          <!--<div>-->
+            <button id="gutterMaterialSet">Set material!</button>
+          <!--</div>-->
+        </div>
+    </div>
+  </body>
+</html>

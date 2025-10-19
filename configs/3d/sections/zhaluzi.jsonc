@@ -1,0 +1,147 @@
+{
+    "type": "zhaluzi",
+
+    "textures": [
+        {
+            "name": "texture_wood",
+            "url": "./assets/textures/wood/wood_texture_base_baseColor.jpg"
+        },
+        {
+            "name": "texture_wood_light",
+            "url": "./assets/textures/wood/wood_texture_light_baseColor.jpg"
+        },
+        {
+            "name": "texture_wood_black",
+            "url": "./assets/textures/wood/wood_texture_black_baseColor.jpg"
+        },
+        {
+            "name": "texture_wood_normal",
+            "url": "./assets/textures/wood/wood_texture_normal.jpg"
+        },
+        {
+            "name": "texture_wood_roughness",
+            "url": "./assets/textures/wood/wood_texture_roughness.png"
+        }
+    ],
+    "models": [
+        {
+            "name": "zhaluzi_wood",
+            "url": "./assets/models/zhaluzi/zhaluzi_wood.obj"
+        },
+        {
+            "name": "zhaluzi_metal",
+            "url": "./assets/models/zhaluzi/zhaluzi_metal.obj"
+        }
+    ],
+    "materials": [
+        {
+            "name": "material_wood",
+            "type": "standart",
+
+            "map": "texture_wood",
+            "normalMap": "texture_wood_normal",
+            "metalness": 0
+        },
+        {
+            "name": "material_wood_black",
+            "type": "standart",
+
+            "map": "texture_wood_black",
+            "normalMap": "texture_wood_normal",
+            "metalness": 0
+        },
+        {
+            "name": "material_wood_painted",
+            "type": "standart",
+
+            "color": "#493c35",
+            "normalMap": "texture_wood_normal",
+            "metalness": 0,
+            "roughness": 0.3
+        },
+        {
+            "name": "material_white",
+            "type": "standart",
+
+            "color": "#FDFDFD",
+            "metalness": 0,
+            "roughness": 0.25
+        },
+        {
+            "name": "material_metal_stainless",
+            "type": "standart",
+
+            "color": "#a7becd",
+            "metalness": 1,
+            "roughness": 0.35
+        }
+    ],
+    "objects": [
+        {
+            "name": "zhaluzi_wood",
+            "model": "zhaluzi_wood",
+            "material": "material_wood",
+            
+            "position": {
+                "x": 0.5,
+                "y": 0,
+                "z": 0
+            }
+        },
+        {
+            "name": "zhaluzi_metal",
+            "model": "zhaluzi_metal",
+            "material": "material_metal_stainless",
+            
+            "position": {
+                "x": 0.5,
+                "y": 0,
+                "z": 0
+            }
+        }
+    ],
+    "frames": [],
+    "sections": [
+        {
+            "object": "zhaluzi_wood",
+            "initial": {
+                "x": 1000,
+                "y": 2200,
+                // will be ignored, make scale on object instead
+                "z": 0
+            },
+            "relative": {
+                "z": { "a": 0.5, "b": 0}
+            }
+        },
+        {
+            "object": "zhaluzi_metal",
+            "initial": {
+                "x": 1000,
+                "y": 2200,
+                // will be ignored, make scale on object instead
+                "z": 0
+            },
+            "relative": {
+                "z": { "a": 0.5, "b": 0}
+            }
+        }
+    ],
+    "customizations": [
+        {
+            "name": "dark",
+            "object": "zhaluzi_wood",
+            "material": "material_wood_black"
+        },
+        {
+            "name": "painted",
+            "object": "zhaluzi_wood",
+            "material": "material_wood_painted"
+        },
+        {
+            "name": "white",
+            "object": "zhaluzi_wood",
+            "material": "material_white"
+        }
+    ]
+}
